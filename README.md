@@ -52,8 +52,8 @@ O algoritmo foi calibrado para satisfazer as seguintes restrições acadêmicas 
 ## 🚀 Como Executar
 
 ```bash
-git clone https://github.com/brunomarafiga/distribuicao_horarios_SIEPE.git
-cd distribuicao_horarios_SIEPE
+git clone https://github.com/brunomarafiga/ensalamento-siepe.git
+cd ensalamento-siepe
 python -m pip install pandas openpyxl
 ```
 
